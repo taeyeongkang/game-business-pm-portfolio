@@ -16,7 +16,9 @@
 ## 코드·시연·검증
 
 <!-- RELEASE_LINKS_START -->
-Spiral의 코드·공공데이터·정적 HTML과 교육 실습은 별도 저장소에 게시할 예정입니다. 주소 확정 전에는 공개 링크로 표시하지 않습니다. [실제 대시보드 화면](projects/02_spiral/README.md#실제-결과-화면)을 참고하세요.
+- [Spiral — 소스 코드·공공데이터·검증 기록](https://github.com/taeyeongkang/spiral-project)
+- [Spiral — 실제 대시보드 웹 시연](https://taeyeongkang.github.io/spiral-project/)
+- [Spiral — 프로젝트 상세 설명 및 분석 결과](projects/02_spiral/README.md)
 <!-- RELEASE_LINKS_END -->
 
 Spiral: 2026.11.27 기존 전체 오프라인 시험 192/192. 이번 2026.12.16 공개본 신규 시험 71/71(데이터·BI·홀드아웃). 전체 192건의 신규 재실행 및 사용자 효과는 아직 확인하지 않았습니다.
